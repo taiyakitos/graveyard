@@ -1,0 +1,87 @@
+@font-face {
+  font-family: "8bitoperator";
+  src: url("8bitoperator_jve.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: "8bitoperator", monospace;
+  background-color: #ffffff; /* Fallback color if the image can't load */
+  text-rendering: optimizeSpeed;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: grayscale; 
+  background-image:  linear-gradient(#ebecff 1.1px, transparent 1.5px), linear-gradient(to right, #ebecff 1.1px, #439cff 1.1px), linear-gradient(to bottom, #0000ff 1.1px, blue 20px);
+  background-size: 22px 22px;
+
+}
+
+h1, h2, h3, h4, h5, h6 { text-align: center;}
+
+p { text-align: center; font-size: 30px; margin-left: 20px;}
+
+a { font-size: 40px; margin-left: 60px; margin-bottom: 60px;}
+
+.titlehead {
+  font-size: 70px; color: white; text-align: Center; -webkit-text-stroke: 2px black; -webkit-text-fill-color: white;
+}
+
+.fullpage { width: 80%; margin-left: 10%; margin-right: 10%; margin-top: 2%; display: block;}
+
+.header { width: 80%; height: auto; margin-left:10%; margin-right: 0%; display: block;
+  background-repeat: no-repeat; /* Prevent the image from repeating */
+  background-size: cover; /* Scale the image to cover the entire container */
+  background-attachment: fixed ; /* Fix the image in place while scrolling */
+  background-color: #ffffff; /* Fallback color if the image can't load */
+}
+
+div img { max-width: 100%; height: auto; }
+
+.myButton {
+	background:linear-gradient(to bottom, #79ddff 5%, #ffffff 100%);
+	background-color:#79bbff;
+	border-radius:5px;
+	border:1px solid #3409f4;
+	display:inline-block;
+	cursor:pointer;
+	color:#008fde;
+	font-size:28px;
+	font-weight:bold;
+	padding:12px 44px;
+	text-decoration:none;
+	/*text-shadow:6px 2px 0px #528ecc;*/
+}
+.myButton:hover {
+	background:linear-gradient(to bottom, #0000ff 5%, #79bbff 100%);
+	color: #eeeeff ;
+	background-color:#0000ff;
+}
+.myButton:active {
+	position:relative;
+	top:1px;
+}
+
+footer {
+	position: relative;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+}
+.foot {
+	width:100%;
+	height:auto;
+	background-repeat: no-repeat; /* Prevent the image from repeating */
+	background-size: cover; /* Scale the image to cover the entire container */
+	background-attachment: fixed ; /* Fix the image in place while scrolling */
+	background-color: #ffffff; /* Fallback color if the image can't load */
+	display: flex;
+	justify-content: center;
+	align-content: center;
+	gap: 16px;
+}
+
+.foot a {
+	font-size: 16px;
+	margin: 0;
+}
